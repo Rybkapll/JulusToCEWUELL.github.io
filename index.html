@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Kliknij pumę</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+img{
+    width: 400px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Kliknij w pumę 3 razy lub naciśnij SPACJĘ</h1>
+
+<img id="puma" src="Puma.jpg" alt="Puma">
+
+<script>
+
+let clicks = 0;
+const targetURL = "https://keyser.gg/?ref=WIERZBICKLIKACPER-6BCGBH";
+
+document.getElementById("puma").addEventListener("click", function(){
+    clicks++;
+
+    if(clicks >= 3){
+        window.location.href = targetURL;
+    }
+});
+
+document.addEventListener("keydown", function(event){
+    if(event.code === "Space"){
+        window.location.href = targetURL;
+    }
+});
+
+</script>
+
+</body>
+</html>
